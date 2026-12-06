@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Bags | Carry the City</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Urban Bags: stylish backpacks, handbags, shoulder bags and totes. Carry the city.">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <button class="icon" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <a href="#top" class="logo">URBAN<span> BAGS</span></a>
+  <nav class="links" id="links">
+   <a href="#shop" data-cat="all">Shop All</a>
+   <a href="#shop" data-cat="backpacks">Backpacks</a>
+   <a href="#shop" data-cat="handbags">Handbags</a>
+   <a href="#shop" data-cat="shoulder">Shoulder Bags</a>
+   <a href="#shop" data-cat="totes">Totes &amp; Sets</a>
+   <a href="#about">About Us</a>
+  </nav>
+  <div class="tools">
+   <input class="search" id="search" type="search" placeholder="Search bags..." aria-label="Search bags">
+   <button class="chip" id="currency" style="background:transparent;color:#fff;padding:5px 10px" aria-label="Change currency">PKR</button>
+   <button class="icon" id="account" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button>
+   <button class="icon" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8zM9 8V6a3 3 0 016 0v2"/></svg><span id="count">0</span></button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Carry the City. Own Your Journey.</h1>
+   <p>Stylish backpacks, handbags and shoulder bags for college, everyday life and every occasion.</p>
+   <a class="btn" href="#shop">Explore Collection</a>
+  </div>
+  <div class="hero-pic"><img src="images/croc-top-handle.jpg" alt="White croc-texture top-handle bag with gold zip"></div>
+ </div>
+</div>
+
+<section class="wrap reveal">
+ <div class="head"><h2>Shop by Category</h2><p>Pick the carry that matches your day.</p></div>
+ <div class="cats" id="cats"></div>
+</section>
+
+<section class="wrap" id="shop">
+ <div class="head"><h2>Featured Products</h2><p>Our latest styles, ready to ship.</p></div>
+ <div class="bar">
+  <div class="tabs" id="tabs">
+   <button class="chip on" data-tab="all">All</button>
+   <button class="chip" data-tab="best">Best Sellers</button>
+   <button class="chip" data-tab="new">New Arrivals</button>
+  </div>
+  <button class="chip on" id="catClear" hidden></button>
+ </div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section class="dark" id="inside">
+ <div class="wrap inside">
+  <div>
+   <div class="head"><h2>What Fits Inside?</h2><p><span id="insideName">Monochrome Street Backpack</span>: switch modes, then tap an item to locate it.</p></div>
+   <div class="tabs" id="modes">
+    <button class="chip on" data-mode="college">College Mode</button>
+    <button class="chip" data-mode="daily">Daily Mode</button>
+   </div>
+   <ul class="items" id="items"></ul>
+  </div>
+  <div class="bag" id="bag" aria-hidden="true"></div>
+ </div>
+</section>
+
+<section class="wrap reveal" id="finderSec">
+ <div class="head" style="text-align:center"><h2>3-Step Bag Finder</h2><p>Answer three questions and get your match.</p></div>
+ <div class="finder" id="finder" aria-live="polite"></div>
+</section>
+
+<div class="trust">
+ <div class="wrap four">
+  <div><b>💧</b><h4>100% Water-Resistant Fabric</h4></div>
+  <div><b>🔒</b><h4>Anti-Theft Hidden Pockets</h4></div>
+  <div><b>🛡️</b><h4>Lifetime Warranty</h4></div>
+  <div><b>🚚</b><h4>Free Express Shipping</h4></div>
+ </div>
+</div>
+
+<section class="wrap about reveal" id="about">
+ <img data-img="floral-tote" alt="Floral print tote bags">
+ <div class="head"><h2>About Urban Bags</h2><p>Stylish bags for students, professionals and everyone who loves to look good on the move. Fresh designs, quality materials and pockets where you actually need them.</p><br><a class="btn" href="#finderSec">Find Your Bag</a></div>
+</section>
+
+<section class="wrap reveal">
+ <div class="head"><h2>Customer Reviews</h2><p>Sample reviews for layout only. Replace with real customer feedback before launch.</p></div>
+ <div class="reviews">
+  <article class="review"><div class="stars">★★★★★</div><p>"Sample: Looks even better in person and the quality is great."</p><div class="who"><span class="avatar">A</span><div><b>Customer A</b><br><small>Photo placeholder</small></div></div></article>
+  <article class="review"><div class="stars">★★★★★</div><p>"Sample: Fits my books, charger and gym shoes without feeling bulky."</p><div class="who"><span class="avatar">B</span><div><b>Customer B</b><br><small>Photo placeholder</small></div></div></article>
+  <article class="review"><div class="stars">★★★★☆</div><p>"Sample: Great weekend duffel. I'd love one more side pocket."</p><div class="who"><span class="avatar">C</span><div><b>Customer C</b><br><small>Photo placeholder</small></div></div></article>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap cols">
+  <div><h4 class="logo">URBAN<span> BAGS</span></h4><p>Carry the city. Own your journey.</p></div>
+  <div><h4>Shop</h4><ul><li><a href="#shop" data-cat="backpacks">Backpacks</a></li><li><a href="#shop" data-cat="handbags">Handbags</a></li><li><a href="#shop" data-cat="shoulder">Shoulder Bags</a></li><li><a href="#shop" data-cat="totes">Totes &amp; Sets</a></li></ul></div>
+  <div><h4>Help</h4><ul><li><a href="#about">About Us</a></li><li><a href="#finderSec">Bag Finder</a></li><li><a href="#inside">What Fits</a></li></ul></div>
+  <div><h4>Join the newsletter</h4><p>New drops and offers.</p><form class="news" id="news"><input type="email" required placeholder="Your email" aria-label="Email"><button class="btn">Subscribe</button></form></div>
+ </div>
+ <div class="wrap copy">© 2026 Urban Bags. All rights reserved.</div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-label="Shopping cart">
+ <div class="dh"><h3>Your Cart</h3><button class="icon" id="closeCart" aria-label="Close cart">✕</button></div>
+ <div id="cartItems"></div>
+ <div class="df"><p><span>Subtotal</span><span id="total"></span></p><button class="btn" id="checkout">Checkout</button></div>
+</aside>
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout" hidden>
+ <form class="mbox" id="orderForm" novalidate>
+  <div class="dh"><h3>Checkout</h3><button type="button" class="icon" id="closeCheckout" aria-label="Close checkout">✕</button></div>
+  <div id="orderSummary"></div>
+  <label>Full name<input name="name" required maxlength="80" autocomplete="name" placeholder="Your name"></label>
+  <label>Phone number<input name="phone" required type="tel" maxlength="16" autocomplete="tel" placeholder="03XX XXXXXXX"></label>
+  <label>Delivery address<textarea name="address" required rows="3" maxlength="250" autocomplete="street-address" placeholder="House, street, city"></textarea></label>
+  <p class="note">Payment: Cash on Delivery</p>
+  <p class="err" id="orderErr" role="alert"></p>
+  <button class="btn" id="placeOrder">Place Order</button>
+ </form>
+ <div class="mbox done" id="orderDone" hidden>
+  <div class="tick">✓</div><h3>Order placed!</h3>
+  <p id="orderMsg"></p>
+  <button class="btn" id="doneBtn">Continue Shopping</button>
+ </div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
